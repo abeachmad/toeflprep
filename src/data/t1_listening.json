@@ -1,0 +1,606 @@
+[
+  {
+    "id": "t1_m1_cr01",
+    "test_set": "t1",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t1_m1_cr01.mp3",
+    "transcript": "Man: Does the building have a parking garage?",
+    "questions": [
+      {
+        "q_id": "t1_m1_cr01_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. No, I haven't received it yet.",
+          "B. Yes, it's just around the corner.",
+          "C. Let's walk to the park.",
+          "D. Several times a month."
+        ],
+        "correct_answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "t1_m1_cr02",
+    "test_set": "t1",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t1_m1_cr02.mp3",
+    "transcript": "Woman: Didn't you book a trip to Australia?",
+    "questions": [
+      {
+        "q_id": "t1_m1_cr02_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. No, the airport is on the right.",
+          "B. Yes, I loved that book!",
+          "C. I'd be happy to sell tickets for the fundraiser.",
+          "D. I'm going to New Zealand instead."
+        ],
+        "correct_answer": "D"
+      }
+    ]
+  },
+  {
+    "id": "t1_m1_cr03",
+    "test_set": "t1",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t1_m1_cr03.mp3",
+    "transcript": "Woman: Who's conducting the safety training?",
+    "questions": [
+      {
+        "q_id": "t1_m1_cr03_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. Elizabeth would be the person to ask.",
+          "B. We'll be gathering in the main conference room.",
+          "C. Did Robert place the food order?",
+          "D. The train station closes at midnight."
+        ],
+        "correct_answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "t1_m1_cr04",
+    "test_set": "t1",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t1_m1_cr04.mp3",
+    "transcript": "Man: Can I purchase this shirt in a different size?",
+    "questions": [
+      {
+        "q_id": "t1_m1_cr04_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. Are you looking for the same color?",
+          "B. Yes, we stock a variety of styles of pants.",
+          "C. All of our stores are open on Sundays.",
+          "D. The store will be remodeled this summer."
+        ],
+        "correct_answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "t1_m1_cr05",
+    "test_set": "t1",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t1_m1_cr05.mp3",
+    "transcript": "Man: Why did Sharon relocate to Belfast?",
+    "questions": [
+      {
+        "q_id": "t1_m1_cr05_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. The suitcases can be stored overhead.",
+          "B. Because I have a doctor's appointment.",
+          "C. I know you have some vacation time coming up.",
+          "D. She was offered a new role."
+        ],
+        "correct_answer": "D"
+      }
+    ]
+  },
+  {
+    "id": "t1_m1_cr06",
+    "test_set": "t1",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t1_m1_cr06.mp3",
+    "transcript": "Woman: How much do these watches cost?",
+    "questions": [
+      {
+        "q_id": "t1_m1_cr06_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. Did you watch the game yesterday?",
+          "B. They start at a hundred dollars.",
+          "C. These models feature a new display.",
+          "D. The admission fee has gone up by twenty dollars."
+        ],
+        "correct_answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "t1_m1_cr07",
+    "test_set": "t1",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t1_m1_cr07.mp3",
+    "transcript": "Woman: Where can I buy a charger for my phone?",
+    "questions": [
+      {
+        "q_id": "t1_m1_cr07_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. Battery recycling is available on Saturdays.",
+          "B. The cost of those phones just went up.",
+          "C. There's a shopping center a few minutes from here.",
+          "D. The cashier charged me too much."
+        ],
+        "correct_answer": "C"
+      }
+    ]
+  },
+  {
+    "id": "t1_m1_cr08",
+    "test_set": "t1",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t1_m1_cr08.mp3",
+    "transcript": "Man: What streaming services do you like to watch shows on?",
+    "questions": [
+      {
+        "q_id": "t1_m1_cr08_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. I don't have a cleaning service.",
+          "B. I'm too busy to watch anything right now.",
+          "C. The stream runs behind the house.",
+          "D. The magazine subscription is expensive."
+        ],
+        "correct_answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "t1_m1_cv01",
+    "test_set": "t1",
+    "module": "m1",
+    "task_type": "cv",
+    "audio_url": "/audio/listening/t1_m1_cv01.mp3",
+    "transcript": "Woman: Have you decided which gym to join?\nMan: I'm torn between the NanoFitness Gym near my house and the Downtown Trainers gym near my work.\nWoman: The second one might suit you. You'll enjoy working up some sweat right after sitting at your desk in front of the computer all day, five days a week.\nMan: True. And Downtown Trainers has the better instructors and nicer equipment, too. But weekends is actually when I do most of my working out, and it'd be easier to do it near home than drive downtown.",
+    "questions": [
+      {
+        "q_id": "t1_m1_cv01_q1",
+        "question": "What kind of job does the man most likely have?",
+        "options": [
+          "A. Fitness instructor",
+          "B. Driver",
+          "C. Office worker",
+          "D. Equipment manufacturer"
+        ],
+        "correct_answer": "C"
+      },
+      {
+        "q_id": "t1_m1_cv01_q2",
+        "question": "What does the man indicate about weekends?",
+        "options": [
+          "A. He sometimes needs to go to work on weekends.",
+          "B. He sometimes repairs equipment in his house on weekends.",
+          "C. He likes to exercise outdoors on weekends.",
+          "D. He exercises more on weekends than on other days."
+        ],
+        "correct_answer": "D"
+      }
+    ]
+  },
+  {
+    "id": "t1_m1_cv02",
+    "test_set": "t1",
+    "module": "m1",
+    "task_type": "cv",
+    "audio_url": "/audio/listening/t1_m1_cv02.mp3",
+    "transcript": "Man: Did you manage to fix your computer?\nWoman: No, it's still acting up. I think I need professional help.\nMan: I know a great repair shop downtown. They fixed mine really quickly last month.\nWoman: Could you send me their contact information?\nMan: Sure, I'll email it to you right after this meeting.",
+    "questions": [
+      {
+        "q_id": "t1_m1_cv02_q1",
+        "question": "Why does the woman need professional help?",
+        "options": [
+          "A. Her computer is not working properly.",
+          "B. She needs to choose a new computer.",
+          "C. She needs new software on her computer.",
+          "D. She has lost access to her email."
+        ],
+        "correct_answer": "A"
+      },
+      {
+        "q_id": "t1_m1_cv02_q2",
+        "question": "What will the man do after the meeting?",
+        "options": [
+          "A. Offer the woman some advice",
+          "B. Call a downtown shop",
+          "C. Get his computer fixed",
+          "D. Share some contact information"
+        ],
+        "correct_answer": "D"
+      }
+    ]
+  },
+  {
+    "id": "t1_m1_an01",
+    "test_set": "t1",
+    "module": "m1",
+    "task_type": "an",
+    "audio_url": "/audio/listening/t1_m1_an01.mp3",
+    "transcript": "Man: Hello everyone. We are excited to invite you to the annual science fair next Friday at 3 P.M. in the university gym. There will be exhibits from various departments showcasing innovative projects in the fields of biology, physics, and chemistry. In addition, there will be lectures on scientific topics aimed at a general audience. Don't miss it!",
+    "questions": [
+      {
+        "q_id": "t1_m1_an01_q1",
+        "question": "Who is the intended audience of the lectures?",
+        "options": [
+          "A. Science students",
+          "B. University professors",
+          "C. Everyone at the science fair",
+          "D. A panel of judges"
+        ],
+        "correct_answer": "C"
+      },
+      {
+        "q_id": "t1_m1_an01_q2",
+        "question": "What does the speaker hope the listeners will do?",
+        "options": [
+          "A. Attend an event",
+          "B. Submit a science project",
+          "C. Join the university gym",
+          "D. Volunteer for an event"
+        ],
+        "correct_answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "t1_m1_at01",
+    "test_set": "t1",
+    "module": "m1",
+    "task_type": "at",
+    "audio_url": "/audio/listening/t1_m1_at01.mp3",
+    "transcript": "Professor: The potlatch is a ceremonial event among Indigenous peoples of the Pacific Northwest coast of North America. A potlatch involves the host giving away their possessions, including food, blankets, and even money, to guests.\n\nThis practice serves multiple social functions, like redistributing wealth, reinforcing social bonds, and asserting status. Potlatches are often held to mark significant occasions, like weddings and such, and they involve feasting, dancing, and storytelling. The lavishness of a potlatch can elevate the host's status by demonstrating wealth and generosity.\n\nOne fascinating aspect of the potlatch is its role in the social and economic structures of the communities that practice it. By redistributing wealth, potlatches ensure that resources circulate within the community, preventing the concentration of wealth in the hands of a few individuals. This practice strengthens community ties and fosters mutual support.\n\nFor people who don't understand the function of potlatches, they may appear to be a waste of resources. Potlatches were even prohibited by the Canadian government in the late-nineteenth century because of this perceived wastefulness. The ban was lifted in the mid-twentieth century, and today, potlatches continue to be an important cultural practice. Let's now examine how Indigenous communities have revived this practice.",
+    "questions": [
+      {
+        "q_id": "t1_m1_at01_q1",
+        "question": "What aspect of the Indigenous peoples of the Northwest coast of North America is the talk mainly about?",
+        "options": [
+          "A. Their economic structures",
+          "B. A traditional event that they participate in",
+          "C. Their relationship with the Canadian government",
+          "D. The role of dancing and storytelling in their social functions"
+        ],
+        "correct_answer": "B"
+      },
+      {
+        "q_id": "t1_m1_at01_q2",
+        "question": "What can a host gain from a potlatch?",
+        "options": [
+          "A. Food",
+          "B. Money",
+          "C. Items like blankets",
+          "D. Social status"
+        ],
+        "correct_answer": "D"
+      },
+      {
+        "q_id": "t1_m1_at01_q3",
+        "question": "What does the speaker imply about the Canadian government of the late-nineteenth century?",
+        "options": [
+          "A. It was not aware of the social function of potlatches.",
+          "B. It wanted Indigenous people to include other Canadians in potlatches.",
+          "C. Its policies contributed to economic growth.",
+          "D. It was extremely wasteful."
+        ],
+        "correct_answer": "A"
+      },
+      {
+        "q_id": "t1_m1_at01_q4",
+        "question": "What aspect of potlatches will the speaker discuss next?",
+        "options": [
+          "A. The ways in which communities brought them back",
+          "B. The countries that ban them",
+          "C. Their effect on wealth distribution",
+          "D. Their possible future"
+        ],
+        "correct_answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "t1_m2_cr01",
+    "test_set": "t1",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t1_m2_cr01.mp3",
+    "transcript": "Man: Don't you have class right now?",
+    "questions": [
+      {
+        "q_id": "t1_m2_cr01_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. My professor is out this week.",
+          "B. The syllabus was just posted.",
+          "C. Yes, it's in my backpack.",
+          "D. I don't think I received one."
+        ],
+        "correct_answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "t1_m2_cr02",
+    "test_set": "t1",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t1_m2_cr02.mp3",
+    "transcript": "Woman: Have you met our new neighbor?",
+    "questions": [
+      {
+        "q_id": "t1_m2_cr02_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. It's a quiet neighborhood.",
+          "B. I haven't yet.",
+          "C. Yes, I'll drop it off tomorrow.",
+          "D. Not usually at this time of day."
+        ],
+        "correct_answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "t1_m2_cr03",
+    "test_set": "t1",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t1_m2_cr03.mp3",
+    "transcript": "Woman: Why does my computer keep shutting down?",
+    "questions": [
+      {
+        "q_id": "t1_m2_cr03_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. Sure, you can borrow my charging cord.",
+          "B. The door should remain shut and locked.",
+          "C. Because the schedule was changed at the last minute.",
+          "D. Sounds like it needs to be repaired."
+        ],
+        "correct_answer": "D"
+      }
+    ]
+  },
+  {
+    "id": "t1_m2_cr04",
+    "test_set": "t1",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t1_m2_cr04.mp3",
+    "transcript": "Man: Why didn't Andy come to the business dinner?",
+    "questions": [
+      {
+        "q_id": "t1_m2_cr04_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. I just met his assistant.",
+          "B. The cafeteria closes at 2 o'clock.",
+          "C. He's working late tonight.",
+          "D. Because I lost mine."
+        ],
+        "correct_answer": "C"
+      }
+    ]
+  },
+  {
+    "id": "t1_m2_cr05",
+    "test_set": "t1",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t1_m2_cr05.mp3",
+    "transcript": "Man: Should we repaint the classrooms in that building?",
+    "questions": [
+      {
+        "q_id": "t1_m2_cr05_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. They usually study together.",
+          "B. The library is past the cafeteria.",
+          "C. I think it's time to do it.",
+          "D. Some new classroom equipment."
+        ],
+        "correct_answer": "C"
+      }
+    ]
+  },
+  {
+    "id": "t1_m2_cr06",
+    "test_set": "t1",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t1_m2_cr06.mp3",
+    "transcript": "Woman: Would you mind making copies of the syllabus for me?",
+    "questions": [
+      {
+        "q_id": "t1_m2_cr06_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. I'll put them on your desk.",
+          "B. Yes, I'll pass along the message.",
+          "C. I like that new coffee maker.",
+          "D. No, the other textbook."
+        ],
+        "correct_answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "t1_m2_cr07",
+    "test_set": "t1",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t1_m2_cr07.mp3",
+    "transcript": "Woman: You managed to get to the concert, didn't you?",
+    "questions": [
+      {
+        "q_id": "t1_m2_cr07_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. I was able to make it to the trade show.",
+          "B. I do not play any instruments.",
+          "C. My manager agreed to the new schedule.",
+          "D. It was a very long drive."
+        ],
+        "correct_answer": "D"
+      }
+    ]
+  },
+  {
+    "id": "t1_m2_cr08",
+    "test_set": "t1",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t1_m2_cr08.mp3",
+    "transcript": "Man: Does the restaurant use organic vegetables?",
+    "questions": [
+      {
+        "q_id": "t1_m2_cr08_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. The menu features two fish entrées.",
+          "B. It depends on the season.",
+          "C. The cost of broccoli has increased.",
+          "D. Yes, the natural lighting is lovely."
+        ],
+        "correct_answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "t1_m2_cv01",
+    "test_set": "t1",
+    "module": "m2",
+    "task_type": "cv",
+    "audio_url": "/audio/listening/t1_m2_cv01.mp3",
+    "transcript": "Woman: Did you finish setting up the new online store?\nMan: Almost. There's just a few more product descriptions to write.\nWoman: Do you need any help with that? I know the stuff we sell pretty intimately.\nMan: Thank you! I'd love to collaborate with you on this. Would you like to meet in my office after lunch?\nWoman: Later in the afternoon would be safer. I have a lunch-time meeting with our newest client today, and I don't know how long that's gonna last.",
+    "questions": [
+      {
+        "q_id": "t1_m2_cv01_q1",
+        "question": "What does the woman offer to help with?",
+        "options": [
+          "A. Deciding which products to sell",
+          "B. Finding new clients",
+          "C. Producing goods",
+          "D. Describing items for sale"
+        ],
+        "correct_answer": "D"
+      },
+      {
+        "q_id": "t1_m2_cv01_q2",
+        "question": "Why does the woman mention a client?",
+        "options": [
+          "A. To emphasize the need for an online store",
+          "B. To propose a strategy for increasing sales",
+          "C. To illustrate the importance of collaboration",
+          "D. To explain why she prefers not to plan a meeting after lunch"
+        ],
+        "correct_answer": "D"
+      }
+    ]
+  },
+  {
+    "id": "t1_m2_an01",
+    "test_set": "t1",
+    "module": "m2",
+    "task_type": "an",
+    "audio_url": "/audio/listening/t1_m2_an01.mp3",
+    "transcript": "Man: Attention everyone. Several students have added this class in recent weeks, and as you can see, it is a bit crowded in here. So starting next week, our class will meet in Room 204 instead of Room 105. Room 204 is in the same building, but one floor up in the east wing. Please remember the change and arrive on time.",
+    "questions": [
+      {
+        "q_id": "t1_m2_an01_q1",
+        "question": "What is the reason for the change described in the announcement?",
+        "options": [
+          "A. Repairs to a classroom",
+          "B. Increased class enrollment",
+          "C. A change in meeting time",
+          "D. An additional assignment"
+        ],
+        "correct_answer": "B"
+      },
+      {
+        "q_id": "t1_m2_an01_q2",
+        "question": "Why does the speaker mention the east wing?",
+        "options": [
+          "A. To announce the location of an event",
+          "B. To notify students of upcoming repairs",
+          "C. To direct students to the professor's office",
+          "D. To help students find a classroom"
+        ],
+        "correct_answer": "D"
+      }
+    ]
+  },
+  {
+    "id": "t1_m2_at01",
+    "test_set": "t1",
+    "module": "m2",
+    "task_type": "at",
+    "audio_url": "/audio/listening/t1_m2_at01.mp3",
+    "transcript": "Professor: Today, we are going to talk about the concept of the gig economy. The gig economy is a labor market characterized by short-term contracts or freelance work, as opposed to permanent jobs. It has gained significant traction in recent years because of technological advancements and the rise of digital platforms like ride-sharing apps and freelance websites.\n\nIn a gig economy, workers typically take on multiple short-term jobs or projects, and they often do so through online platforms that connect them directly with clients. This can offer greater flexibility compared to traditional employment, as workers can choose when and where they wanna work. Companies benefit from the gig economy by reducing overhead costs associated with full-time employees, like for office space. This allows them to vary their workforce according to demand, which can be particularly useful during peak seasons or for specific projects.\n\nOn the other hand, gig workers may face difficulties in securing consistent work and may have to juggle multiple gigs to make a living. Next, we will discuss potential regulatory responses to protect gig workers and after that: the implications of the gig economy on traditional labor markets.",
+    "questions": [
+      {
+        "q_id": "t1_m2_at01_q1",
+        "question": "What is the main topic of the talk?",
+        "options": [
+          "A. The advantages of traditional employment",
+          "B. The benefits of using apps instead of websites",
+          "C. A new type of work tied to advances in technology",
+          "D. A plan to restructure contract work"
+        ],
+        "correct_answer": "C"
+      },
+      {
+        "q_id": "t1_m2_at01_q2",
+        "question": "Why does the speaker mention ride-sharing apps and freelance websites?",
+        "options": [
+          "A. To give examples of digital platforms in the gig economy",
+          "B. To explain a problem with overhead costs",
+          "C. To discuss how work conditions for gig workers have improved",
+          "D. To illustrate technologies used both by companies and by their customers"
+        ],
+        "correct_answer": "A"
+      },
+      {
+        "q_id": "t1_m2_at01_q3",
+        "question": "According to the speaker, what is a challenge for gig workers?",
+        "options": [
+          "A. High overhead costs",
+          "B. Limited flexibility",
+          "C. Lack of a stable income",
+          "D. Little office space"
+        ],
+        "correct_answer": "C"
+      },
+      {
+        "q_id": "t1_m2_at01_q4",
+        "question": "What will the speaker discuss next?",
+        "options": [
+          "A. The challenges of digital platforms for gig workers",
+          "B. The efforts of regulators to protect gig workers",
+          "C. The types of labor markets with many gig workers",
+          "D. The advantages of flexible working hours for gig workers"
+        ],
+        "correct_answer": "B"
+      }
+    ]
+  }
+]

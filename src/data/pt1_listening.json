@@ -1,0 +1,606 @@
+[
+  {
+    "id": "pt1_m1_cr01",
+    "test_set": "pt1",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/pt1_m1_cr01.ogg",
+    "transcript": "Woman: Didn't I just see you in the library an hour ago?",
+    "questions": [
+      {
+        "q_id": "pt1_m1_cr01_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. As a matter of fact, I was returning a book.",
+          "B. Yes, you can find it in the reference section.",
+          "C. I don't think I'll have enough time to do that.",
+          "D. Actually, I think I can get there a little earlier."
+        ],
+        "correct_answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "pt1_m1_cr02",
+    "test_set": "pt1",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/pt1_m1_cr02.ogg",
+    "transcript": "Man: Where is the nearest bus stop?",
+    "questions": [
+      {
+        "q_id": "pt1_m1_cr02_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. I nearly missed the bus.",
+          "B. Every 30 minutes.",
+          "C. I can help you find it.",
+          "D. I'll take the subway instead."
+        ],
+        "correct_answer": "C"
+      }
+    ]
+  },
+  {
+    "id": "pt1_m1_cr03",
+    "test_set": "pt1",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/pt1_m1_cr03.ogg",
+    "transcript": "Woman: How do I contact customer service?",
+    "questions": [
+      {
+        "q_id": "pt1_m1_cr03_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. Yes, you're allowed to do that.",
+          "B. Use the convenient chat feature.",
+          "C. No, I don't mind.",
+          "D. They provide good service."
+        ],
+        "correct_answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "pt1_m1_cr04",
+    "test_set": "pt1",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/pt1_m1_cr04.ogg",
+    "transcript": "Woman: I'm afraid I'm not available this evening.",
+    "questions": [
+      {
+        "q_id": "pt1_m1_cr04_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. Oh, that's too early.",
+          "B. How about tomorrow night then?",
+          "C. She arrived this afternoon.",
+          "D. No, that's not necessary."
+        ],
+        "correct_answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "pt1_m1_cr05",
+    "test_set": "pt1",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/pt1_m1_cr05.ogg",
+    "transcript": "Man: Isn't the post office open today?",
+    "questions": [
+      {
+        "q_id": "pt1_m1_cr05_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. No, it's my package.",
+          "B. It's just around the corner!",
+          "C. I think he's come home already.",
+          "D. Let's check the schedule online."
+        ],
+        "correct_answer": "D"
+      }
+    ]
+  },
+  {
+    "id": "pt1_m1_cr06",
+    "test_set": "pt1",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/pt1_m1_cr06.ogg",
+    "transcript": "Woman: If you need me, just text.",
+    "questions": [
+      {
+        "q_id": "pt1_m1_cr06_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. I can help you with that.",
+          "B. You don't need any more information.",
+          "C. You have a lot of questions, don't you?",
+          "D. You haven't given me your number yet."
+        ],
+        "correct_answer": "D"
+      }
+    ]
+  },
+  {
+    "id": "pt1_m1_cr07",
+    "test_set": "pt1",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/pt1_m1_cr07.ogg",
+    "transcript": "Woman: So the store is open for business all weekend?",
+    "questions": [
+      {
+        "q_id": "pt1_m1_cr07_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. Yes, there is a major power outage.",
+          "B. Yes, it's under renovation.",
+          "C. Yes, it's closed all day on Sunday.",
+          "D. Yes, they're having a huge sale."
+        ],
+        "correct_answer": "D"
+      }
+    ]
+  },
+  {
+    "id": "pt1_m1_cr08",
+    "test_set": "pt1",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/pt1_m1_cr08.ogg",
+    "transcript": "Man: Did you attend the seminar?",
+    "questions": [
+      {
+        "q_id": "pt1_m1_cr08_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. I overslept.",
+          "B. No, not very well.",
+          "C. Have you asked your professor?",
+          "D. I forgot to look."
+        ],
+        "correct_answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "pt1_m1_cv01",
+    "test_set": "pt1",
+    "module": "m1",
+    "task_type": "cv",
+    "audio_url": "/audio/listening/pt1_m1_cv01.ogg",
+    "transcript": "Woman: Need anything from the supermarket?\nMan: Huh? Aren't we getting ready to go see that play in a few minutes?\nWoman: That's tomorrow.\nMan: Oh. Wow, I'd forget my head if it wasn't screwed on.... Guess I don't need to change my clothes after all.\nWoman: So, you weren't planning to prepare dinner?\nMan: No, but I can. What do you want?\nWoman: Just something light and healthy. So, can you go shopping instead?\nMan: Yeah, sure. How about salmon and salad? Want anything else?\nWoman: No, that's good. Thanks!",
+    "questions": [
+      {
+        "q_id": "pt1_m1_cv01_q1",
+        "question": "What does the woman imply that she was about to do?",
+        "options": [
+          "A. See a play",
+          "B. Change her clothes",
+          "C. Go shopping",
+          "D. Eat dinner"
+        ],
+        "correct_answer": "C"
+      },
+      {
+        "q_id": "pt1_m1_cv01_q2",
+        "question": "Why does the man say \"I'd forget my head if it wasn't screwed on\"?",
+        "options": [
+          "A. He forgot what the woman wanted him to buy.",
+          "B. He forgot about the timing of their plans.",
+          "C. He forgot what they were going to eat for dinner.",
+          "D. He forgot to buy salmon and salad at the supermarket."
+        ],
+        "correct_answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "pt1_m1_cv02",
+    "test_set": "pt1",
+    "module": "m1",
+    "task_type": "cv",
+    "audio_url": "/audio/listening/pt1_m1_cv02.ogg",
+    "transcript": "Man: Did you see the maintenance request about the air-conditioning?\nWoman: Yes, I called the technician this morning. They said someone should be here shortly.\nMan: That's a relief. It's getting uncomfortably warm in here.\nWoman: I know—I called as soon as I noticed. Hopefully, it's just a minor issue and they can get it working again without too much delay. In the meantime, why don't you go out to lunch early? Maybe it'll be better when you get back.",
+    "questions": [
+      {
+        "q_id": "pt1_m1_cv02_q1",
+        "question": "Why did the woman call a technician?",
+        "options": [
+          "A. An air-conditioner is leaking.",
+          "B. A room is too hot.",
+          "C. An elevator needs maintenance.",
+          "D. A window will not open."
+        ],
+        "correct_answer": "B"
+      },
+      {
+        "q_id": "pt1_m1_cv02_q2",
+        "question": "What does the woman suggest the man do?",
+        "options": [
+          "A. Finish an assignment early",
+          "B. Wait for a service agent",
+          "C. Open a door",
+          "D. Take a break early"
+        ],
+        "correct_answer": "D"
+      }
+    ]
+  },
+  {
+    "id": "pt1_m1_an01",
+    "test_set": "pt1",
+    "module": "m1",
+    "task_type": "an",
+    "audio_url": "/audio/listening/pt1_m1_an01.ogg",
+    "transcript": "Man: Good afternoon, everyone. I am excited to inform you that Dr. Cynthia Palmer, a renowned expert in environmental science, will be giving a guest lecture next Monday at 2 PM in Waldman Auditorium. Dr. Palmer will discuss the latest advancements in sustainable energy solutions and their impact on global climate change. Due to her popularity and the high interest in her work, I highly recommend arriving early to secure a seat.",
+    "questions": [
+      {
+        "q_id": "pt1_m1_an01_q1",
+        "question": "What is the announcement about?",
+        "options": [
+          "A. A guest lecture",
+          "B. A different location for a class",
+          "C. Requirements for a class",
+          "D. A new university science course"
+        ],
+        "correct_answer": "A"
+      },
+      {
+        "q_id": "pt1_m1_an01_q2",
+        "question": "Why does the professor mention Dr. Palmer's popularity?",
+        "options": [
+          "A. To encourage students to read her work",
+          "B. To indicate why she was invited to the university",
+          "C. To compare her to other invited experts",
+          "D. To explain why students should arrive early"
+        ],
+        "correct_answer": "D"
+      }
+    ]
+  },
+  {
+    "id": "pt1_m1_at01",
+    "test_set": "pt1",
+    "module": "m1",
+    "task_type": "at",
+    "audio_url": "/audio/listening/pt1_m1_at01.ogg",
+    "transcript": "Podcast Host: Did you see that new thriller movie that came out last week? I did and loved it. The action, the plot twists... I was totally captivated. Time just flew by. Not a single thought occurred to me that was unrelated to the movie. What I experienced is what psychologists call hard fascination. Hard fascination means intense focus and concentration. Whether it's TV programs, video games... hard fascination is all too easy to come by in this modern world.\n\nThere's another type of fascination—soft fascination. There's still effortless attention, meaning that no special effort is required for you to stay focused, but there's still room for other thoughts. When I take a walk in the park and look at the flowers and trees, for example, I might be thinking in the back of my mind about my dinner plans.\n\nNow, one thing to know is hard fascination causes mental fatigue. The mind is so intensely focused that it gets tired fast. What follows mental fatigue? You might find yourself easily distracted, irritable, and stressed. Soft fascination, in contrast, engages a different part of the brain—the DMN, or Default Mode Network, which soothes the mind and helps combat mental fatigue. So next time you feel like your mind is on overload, turn off the TV, put down your phone. Take a walk, or simply sit and stare at the clouds.",
+    "questions": [
+      {
+        "q_id": "pt1_m1_at01_q1",
+        "question": "What is the topic of the talk?",
+        "options": [
+          "A. How psychologists study attention",
+          "B. How to keep the mind focused",
+          "C. Two types of fascination",
+          "D. The benefits of hard fascination"
+        ],
+        "correct_answer": "C"
+      },
+      {
+        "q_id": "pt1_m1_at01_q2",
+        "question": "Why does the speaker mention a movie?",
+        "options": [
+          "A. To compare different types of movies",
+          "B. To introduce a concept in psychology",
+          "C. To explain how movies affect emotions",
+          "D. To encourage listeners to watch more movies"
+        ],
+        "correct_answer": "B"
+      },
+      {
+        "q_id": "pt1_m1_at01_q3",
+        "question": "What does the speaker say about her walk in the park?",
+        "options": [
+          "A. It is similar to her experience watching a good movie.",
+          "B. Her mind has space for thoughts unrelated to nature.",
+          "C. She needs to put in special effort to stay focused on flowers and trees.",
+          "D. She gets mental fatigue from her mind engaging in hard fascination."
+        ],
+        "correct_answer": "B"
+      },
+      {
+        "q_id": "pt1_m1_at01_q4",
+        "question": "What does the speaker say about Default Mode Network?",
+        "options": [
+          "A. It is involved in soft fascination.",
+          "B. It leads to irritability and stress.",
+          "C. It is easily tired from overuse.",
+          "D. Its effect is unknown to psychologists."
+        ],
+        "correct_answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "pt1_m2_cr01",
+    "test_set": "pt1",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/pt1_m2_cr01.ogg",
+    "transcript": "Woman: Who is the new manager?",
+    "questions": [
+      {
+        "q_id": "pt1_m2_cr01_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. She started last week.",
+          "B. I'm unsure, but I can find out.",
+          "C. Let's welcome the new manager.",
+          "D. The position has been filled."
+        ],
+        "correct_answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "pt1_m2_cr02",
+    "test_set": "pt1",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/pt1_m2_cr02.ogg",
+    "transcript": "Man: When is the due date for the report?",
+    "questions": [
+      {
+        "q_id": "pt1_m2_cr02_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. Please wait while I look that up.",
+          "B. Give me some dates.",
+          "C. No, I have another due date.",
+          "D. Yes, that's correct."
+        ],
+        "correct_answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "pt1_m2_cr03",
+    "test_set": "pt1",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/pt1_m2_cr03.ogg",
+    "transcript": "Man: I'm going to get some groceries.",
+    "questions": [
+      {
+        "q_id": "pt1_m2_cr03_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. Every Wednesday.",
+          "B. In aisle 4.",
+          "C. The cinema is not open today.",
+          "D. Let's go together."
+        ],
+        "correct_answer": "D"
+      }
+    ]
+  },
+  {
+    "id": "pt1_m2_cr04",
+    "test_set": "pt1",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/pt1_m2_cr04.ogg",
+    "transcript": "Woman: Would you like a copy of my notes?",
+    "questions": [
+      {
+        "q_id": "pt1_m2_cr04_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. The research facility.",
+          "B. That would be great.",
+          "C. The break is in an hour.",
+          "D. Two bullet points."
+        ],
+        "correct_answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "pt1_m2_cr05",
+    "test_set": "pt1",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/pt1_m2_cr05.ogg",
+    "transcript": "Man: Sami and Layla are on their way to the café.",
+    "questions": [
+      {
+        "q_id": "pt1_m2_cr05_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. Should we join them?",
+          "B. Did you like the concert?",
+          "C. Yesterday evening.",
+          "D. The best coffee."
+        ],
+        "correct_answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "pt1_m2_cr06",
+    "test_set": "pt1",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/pt1_m2_cr06.ogg",
+    "transcript": "Woman: I'd like to hear your thoughts on the job candidates.",
+    "questions": [
+      {
+        "q_id": "pt1_m2_cr06_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. I'm revising my résumé.",
+          "B. I'll set up a meeting for us to talk.",
+          "C. She just got a promotion.",
+          "D. Yes, the training is complete."
+        ],
+        "correct_answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "pt1_m2_cr07",
+    "test_set": "pt1",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/pt1_m2_cr07.ogg",
+    "transcript": "Woman: How much does expedited shipping cost?",
+    "questions": [
+      {
+        "q_id": "pt1_m2_cr07_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. It's one of many.",
+          "B. Twice last week.",
+          "C. We don't offer that.",
+          "D. I'd like the bill, please."
+        ],
+        "correct_answer": "C"
+      }
+    ]
+  },
+  {
+    "id": "pt1_m2_cr08",
+    "test_set": "pt1",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/pt1_m2_cr08.ogg",
+    "transcript": "Man: If you need more information, contact Ms. Lee.",
+    "questions": [
+      {
+        "q_id": "pt1_m2_cr08_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. I can help with that.",
+          "B. What is her role in the company?",
+          "C. You ask a lot of questions.",
+          "D. And whom should I contact?"
+        ],
+        "correct_answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "pt1_m2_cv01",
+    "test_set": "pt1",
+    "module": "m2",
+    "task_type": "cv",
+    "audio_url": "/audio/listening/pt1_m2_cv01.ogg",
+    "transcript": "Man: I'm trying to decide whether to get a smartphone or a tablet. What do you think?\nWoman: It depends on what you need it for. If you want something portable and easy to use on the go, a smartphone is better.\nMan: That's true. But I like the larger screen on a tablet for watching videos and reading.\nWoman: In that case....\nMan: I better think about it some more.",
+    "questions": [
+      {
+        "q_id": "pt1_m2_cv01_q1",
+        "question": "What is the man trying to decide between?",
+        "options": [
+          "A. A laptop and a smartphone",
+          "B. A smartphone and a tablet",
+          "C. A tablet and a desktop computer",
+          "D. A smartphone and a smartwatch"
+        ],
+        "correct_answer": "B"
+      },
+      {
+        "q_id": "pt1_m2_cv01_q2",
+        "question": "What reason does the woman give for her suggestion?",
+        "options": [
+          "A. The device is cheaper.",
+          "B. The device is easier to use on the go.",
+          "C. The device has a larger screen.",
+          "D. The device has better battery life."
+        ],
+        "correct_answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "pt1_m2_an01",
+    "test_set": "pt1",
+    "module": "m2",
+    "task_type": "an",
+    "audio_url": "/audio/listening/pt1_m2_an01.ogg",
+    "transcript": "Man: Attention everyone! The student lounge will be closed tomorrow from one P.M. to three P.M. for maintenance. We will be repairing a broken pipe in the ceiling. We apologize for any inconvenience this may cause. Please plan accordingly and consider using the library or the campus café during this time.",
+    "questions": [
+      {
+        "q_id": "pt1_m2_an01_q1",
+        "question": "What is the main purpose of the announcement?",
+        "options": [
+          "A. To inform students about a schedule change",
+          "B. To announce new lounge amenities",
+          "C. To notify students of a new facility",
+          "D. To encourage students to use the lounge more"
+        ],
+        "correct_answer": "A"
+      },
+      {
+        "q_id": "pt1_m2_an01_q2",
+        "question": "What should students do during the closure?",
+        "options": [
+          "A. Wait in the lounge",
+          "B. Assist with the maintenance",
+          "C. Use alternate spaces",
+          "D. Visit the library website"
+        ],
+        "correct_answer": "C"
+      }
+    ]
+  },
+  {
+    "id": "pt1_m2_at01",
+    "test_set": "pt1",
+    "module": "m2",
+    "task_type": "at",
+    "audio_url": "/audio/listening/pt1_m2_at01.ogg",
+    "transcript": "Professor: An ecological footprint is a measure of the environmental impact of an individual, community, or country. It calculates the amount of natural resources consumed and the waste generated by human activities, usually expressed in global hectares. By comparing ecological footprints, we can understand how different lifestyles and practices contribute to resource depletion and environmental degradation.\n\nFor instance, the ecological footprint of someone living in a developed country is typically larger than that of someone living in a developing country, mainly due to higher consumption levels and waste production. Factors such as energy use, transportation, food consumption, and housing play significant roles in determining the size of an ecological footprint.\n\nUnderstanding ecological footprints is crucial for promoting sustainability. It helps identify areas where changes can be made to reduce environmental impact. For example, if you consume locally produced foods, you'll likely reduce your ecological footprint because less energy will be used for transporting that food. Governments and organizations can use ecological footprint data to develop policies aimed at achieving sustainable development. I'll discuss some examples of that next.",
+    "questions": [
+      {
+        "q_id": "pt1_m2_at01_q1",
+        "question": "What is the main topic of the talk?",
+        "options": [
+          "A. Changes in consumption in societies over time",
+          "B. A measure of environmental impact",
+          "C. Environmentally damaging activities",
+          "D. The role of governments in sustainability"
+        ],
+        "correct_answer": "B"
+      },
+      {
+        "q_id": "pt1_m2_at01_q2",
+        "question": "Why does the speaker mention developed and developing countries?",
+        "options": [
+          "A. To contradict a theory related to the ecological footprint",
+          "B. To show that resource depletion can be similar regardless of lifestyle",
+          "C. To illustrate the usefulness of comparing ecological footprints",
+          "D. To point out that production efficiency reduces the ecological footprint"
+        ],
+        "correct_answer": "C"
+      },
+      {
+        "q_id": "pt1_m2_at01_q3",
+        "question": "What does the speaker mention as a way that people can reduce their ecological footprint?",
+        "options": [
+          "A. By disposing of waste appropriately",
+          "B. By joining an environmental organization",
+          "C. By using environmentally friendly forms of transportation",
+          "D. By eating locally produced food"
+        ],
+        "correct_answer": "D"
+      },
+      {
+        "q_id": "pt1_m2_at01_q4",
+        "question": "What will the speaker most likely discuss next?",
+        "options": [
+          "A. How information about ecological footprints has been used in creating policies",
+          "B. How data about ecological footprints has been collected",
+          "C. Why the idea of ecological footprint is often misunderstood",
+          "D. Why sustainable development can be difficult to achieve"
+        ],
+        "correct_answer": "A"
+      }
+    ]
+  }
+]

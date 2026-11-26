@@ -1,0 +1,606 @@
+[
+  {
+    "id": "t5_m1_cr01",
+    "test_set": "t5",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t5_m1_cr01.ogg",
+    "transcript": "Woman: Is the gym open right now?",
+    "questions": [
+      {
+        "q_id": "t5_m1_cr01_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. I think so.",
+          "B. He is tired.",
+          "C. Yesterday evening.",
+          "D. Last time."
+        ],
+        "correct_answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "t5_m1_cr02",
+    "test_set": "t5",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t5_m1_cr02.ogg",
+    "transcript": "Woman: Could you help me review this report?",
+    "questions": [
+      {
+        "q_id": "t5_m1_cr02_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. It's on the table.",
+          "B. Not right now.",
+          "C. Yes, last Monday.",
+          "D. Sure, let's have some."
+        ],
+        "correct_answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "t5_m1_cr03",
+    "test_set": "t5",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t5_m1_cr03.ogg",
+    "transcript": "Man: Could you please forward me the e-mail?",
+    "questions": [
+      {
+        "q_id": "t5_m1_cr03_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. Yes, in the computer.",
+          "B. I had the same complaint.",
+          "C. It's facing forward.",
+          "D. I'll send it immediately."
+        ],
+        "correct_answer": "D"
+      }
+    ]
+  },
+  {
+    "id": "t5_m1_cr04",
+    "test_set": "t5",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t5_m1_cr04.ogg",
+    "transcript": "Man: It's quite chilly outside, isn't it?",
+    "questions": [
+      {
+        "q_id": "t5_m1_cr04_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. Last night, I think.",
+          "B. Perhaps soon.",
+          "C. The soup is great.",
+          "D. Not really."
+        ],
+        "correct_answer": "D"
+      }
+    ]
+  },
+  {
+    "id": "t5_m1_cr05",
+    "test_set": "t5",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t5_m1_cr05.ogg",
+    "transcript": "Woman: Did you finalize the proposal?",
+    "questions": [
+      {
+        "q_id": "t5_m1_cr05_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. Sure, I'm free.",
+          "B. That's a good choice.",
+          "C. Sorry—I forgot.",
+          "D. We saved you a seat."
+        ],
+        "correct_answer": "C"
+      }
+    ]
+  },
+  {
+    "id": "t5_m1_cr06",
+    "test_set": "t5",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t5_m1_cr06.ogg",
+    "transcript": "Man: Is the meeting at ten a.m.?",
+    "questions": [
+      {
+        "q_id": "t5_m1_cr06_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. This evening is fine.",
+          "B. Sure, let's talk soon.",
+          "C. No, in the conference room.",
+          "D. I believe it was cancelled."
+        ],
+        "correct_answer": "D"
+      }
+    ]
+  },
+  {
+    "id": "t5_m1_cr07",
+    "test_set": "t5",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t5_m1_cr07.ogg",
+    "transcript": "Man: Where is the nearest pharmacy?",
+    "questions": [
+      {
+        "q_id": "t5_m1_cr07_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. They are open late.",
+          "B. The shipment arrived this morning.",
+          "C. There's one inside the supermarket.",
+          "D. I had a good experience there."
+        ],
+        "correct_answer": "C"
+      }
+    ]
+  },
+  {
+    "id": "t5_m1_cr08",
+    "test_set": "t5",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t5_m1_cr08.ogg",
+    "transcript": "Man: Which room is the meeting in?",
+    "questions": [
+      {
+        "q_id": "t5_m1_cr08_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. The same one as last week.",
+          "B. A lot of people can't make it.",
+          "C. Right after lunch.",
+          "D. There wasn't enough room for everyone last time."
+        ],
+        "correct_answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "t5_m1_cv01",
+    "test_set": "t5",
+    "module": "m1",
+    "task_type": "cv",
+    "audio_url": "/audio/listening/t5_m1_cv01.ogg",
+    "transcript": "Woman: My lease is up at the end of the month.\nMan: Have you started looking for a new apartment to rent yet?\nWoman: Yes, but I haven't found anything that I like.\nMan: Have you tried looking downtown? Now that they've finally finished building the giant new hotel there, it's a much cleaner and quieter area.\nWoman: That's a good idea. I'll check online tonight.",
+    "questions": [
+      {
+        "q_id": "t5_m1_cv01_q1",
+        "question": "What is the woman trying to do?",
+        "options": [
+          "A. Find a new job",
+          "B. Rent a new apartment",
+          "C. Renew a lease",
+          "D. Book a hotel room"
+        ],
+        "correct_answer": "B"
+      },
+      {
+        "q_id": "t5_m1_cv01_q2",
+        "question": "What does the man imply when he mentions a new hotel?",
+        "options": [
+          "A. The woman should book a room in the new hotel.",
+          "B. The woman should check information about the new hotel online.",
+          "C. Downtown apartments are very expensive.",
+          "D. The downtown area was not a nice place to live until recently."
+        ],
+        "correct_answer": "D"
+      }
+    ]
+  },
+  {
+    "id": "t5_m1_cv02",
+    "test_set": "t5",
+    "module": "m1",
+    "task_type": "cv",
+    "audio_url": "/audio/listening/t5_m1_cv02.ogg",
+    "transcript": "Man: Did you manage to fix the issue with your computer?\nWoman: I did. It turned out to be a software problem.\nMan: Great. What did you do to resolve it?\nWoman: I updated the operating system, and now everything is working fine.\nMan: It's always a relief when it's something simple and not hardware-related.\nWoman: Absolutely. My manager told me his computer suddenly powered off last month; it turned out to be a hardware issue, and he had to buy a new computer.",
+    "questions": [
+      {
+        "q_id": "t5_m1_cv02_q1",
+        "question": "What problem did the woman have with her computer?",
+        "options": [
+          "A. A hardware issue",
+          "B. A software issue",
+          "C. A network issue",
+          "D. A power issue"
+        ],
+        "correct_answer": "B"
+      },
+      {
+        "q_id": "t5_m1_cv02_q2",
+        "question": "Why does the woman mention her manager?",
+        "options": [
+          "A. To explain why she needed her computer urgently",
+          "B. To indicate that hardware issues can be particularly problematic",
+          "C. To provide details about how she solved a problem",
+          "D. To describe the benefits of a new operating system"
+        ],
+        "correct_answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "t5_m1_an01",
+    "test_set": "t5",
+    "module": "m1",
+    "task_type": "an",
+    "audio_url": "/audio/listening/t5_m1_an01.ogg",
+    "transcript": "Woman: Please note that we will not be meeting on Friday. I just received a last-minute invitation to present at a conference this weekend, and I'll be flying on Friday. I know that you were going to start your presentations then. Julie and Max, we'll just move you to Monday, and those scheduled for Monday will move to Wednesday, and so on. This will actually give everyone a few extra days to work on your presentations.",
+    "questions": [
+      {
+        "q_id": "t5_m1_an01_q1",
+        "question": "What will the speaker be doing on Friday?",
+        "options": [
+          "A. Traveling to a conference",
+          "B. Listening to student presentations",
+          "C. Grading student projects",
+          "D. Giving a presentation to her colleagues"
+        ],
+        "correct_answer": "A"
+      },
+      {
+        "q_id": "t5_m1_an01_q2",
+        "question": "What can be concluded about Julie and Max?",
+        "options": [
+          "A. They asked for extra time to work on a project.",
+          "B. They recently attended a conference.",
+          "C. They will have to miss class on Monday.",
+          "D. They are the first students who will give presentations."
+        ],
+        "correct_answer": "D"
+      }
+    ]
+  },
+  {
+    "id": "t5_m1_at01",
+    "test_set": "t5",
+    "module": "m1",
+    "task_type": "at",
+    "audio_url": "/audio/listening/t5_m1_at01.ogg",
+    "transcript": "Woman: The placebo effect occurs when people experience real health improvements after receiving a treatment with no medical value—like a sugar pill—simply because they believe it's real. Clinical trials use various placebos, including creams, gels, or even fake devices. It's important that these are designed to closely resemble actual treatments. This ensures that participants can't tell whether they're receiving the real treatment or the placebo, which in turn keeps the study fair and the results scientifically reliable. The placebo effect highlights the powerful connection between mind and body. It's influenced by factors such as patient expectations, how the treatment is delivered, and the provider's credibility. In fact, a recent study found that when people expect relief, their brains respond as if real medicine has been given. This expectation alone can trigger specific brain activity, activating a pathway that links regions involved in thought, emotion, and movement. When these areas work together, they create a kind of bridge, connecting mind and body—mental belief and physical response. While placebos don't actually cure diseases, the belief that a treatment will work can lead to real improvements in how a patient feels. So, when combined with actual medicine, I believe this psychological boost can enhance overall care.",
+    "questions": [
+      {
+        "q_id": "t5_m1_at01_q1",
+        "question": "What does the speaker mainly discuss?",
+        "options": [
+          "A. How scientists first discovered the placebo effect",
+          "B. How the brain drives the placebo effect",
+          "C. What types of medications are used in clinical trials",
+          "D. What role pharmaceutical companies play in placebo research"
+        ],
+        "correct_answer": "B"
+      },
+      {
+        "q_id": "t5_m1_at01_q2",
+        "question": "What point does the speaker make about the various types of placebos?",
+        "options": [
+          "A. They should be cheaper than the actual treatment.",
+          "B. They should be colorful and eye-catching.",
+          "C. They must undergo testing before clinical use.",
+          "D. They must resemble real treatments."
+        ],
+        "correct_answer": "D"
+      },
+      {
+        "q_id": "t5_m1_at01_q3",
+        "question": "Why does the speaker discuss \"creating a kind of bridge\"?",
+        "options": [
+          "A. To illustrate how expectation can lead to physical response",
+          "B. To describe how medicine travels through the body",
+          "C. To clarify how emotions can block medical progress",
+          "D. To discuss the chemical composition of placebos"
+        ],
+        "correct_answer": "A"
+      },
+      {
+        "q_id": "t5_m1_at01_q4",
+        "question": "What is the speaker's opinion about the use of placebos in health care?",
+        "options": [
+          "A. Placebos are not very relevant to patient care.",
+          "B. Placebos can complement traditional therapies.",
+          "C. Placebos are only beneficial in psychological experiments.",
+          "D. Placebos should be studied more before being used in clinical settings."
+        ],
+        "correct_answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "t5_m2_cr01",
+    "test_set": "t5",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t5_m2_cr01.ogg",
+    "transcript": "Woman: How do you turn on the projector?",
+    "questions": [
+      {
+        "q_id": "t5_m2_cr01_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. The images are a little fuzzy.",
+          "B. I think it might be broken.",
+          "C. It printed ten copies by mistake.",
+          "D. I've needed a new monitor for a while."
+        ],
+        "correct_answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "t5_m2_cr02",
+    "test_set": "t5",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t5_m2_cr02.ogg",
+    "transcript": "Woman: Should we meet today or tomorrow?",
+    "questions": [
+      {
+        "q_id": "t5_m2_cr02_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. I'm available either day.",
+          "B. I will forward it to the team.",
+          "C. We were short-staffed yesterday.",
+          "D. It was printed this morning."
+        ],
+        "correct_answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "t5_m2_cr03",
+    "test_set": "t5",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t5_m2_cr03.ogg",
+    "transcript": "Man: When is the next train to London?",
+    "questions": [
+      {
+        "q_id": "t5_m2_cr03_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. Later this evening.",
+          "B. Not too far from here.",
+          "C. It stops in Oxford.",
+          "D. It's often crowded."
+        ],
+        "correct_answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "t5_m2_cr04",
+    "test_set": "t5",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t5_m2_cr04.ogg",
+    "transcript": "Woman: Why did you leave early?",
+    "questions": [
+      {
+        "q_id": "t5_m2_cr04_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. I'll add it to the agenda.",
+          "B. I wasn't interested in the second half.",
+          "C. As soon as possible.",
+          "D. I'll need to check the schedule."
+        ],
+        "correct_answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "t5_m2_cr05",
+    "test_set": "t5",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t5_m2_cr05.ogg",
+    "transcript": "Woman: Do you prefer tea or coffee?",
+    "questions": [
+      {
+        "q_id": "t5_m2_cr05_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. With milk, please.",
+          "B. On Thursday.",
+          "C. Try some sugar.",
+          "D. Coffee would be great."
+        ],
+        "correct_answer": "D"
+      }
+    ]
+  },
+  {
+    "id": "t5_m2_cr06",
+    "test_set": "t5",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t5_m2_cr06.ogg",
+    "transcript": "Man: Could you assist with the presentation?",
+    "questions": [
+      {
+        "q_id": "t5_m2_cr06_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. Here's your receipt.",
+          "B. At the library.",
+          "C. On the right.",
+          "D. Maybe later."
+        ],
+        "correct_answer": "D"
+      }
+    ]
+  },
+  {
+    "id": "t5_m2_cr07",
+    "test_set": "t5",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t5_m2_cr07.ogg",
+    "transcript": "Man: Where did you leave the keys?",
+    "questions": [
+      {
+        "q_id": "t5_m2_cr07_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. At five p.m.",
+          "B. In the drawer.",
+          "C. Every Sunday.",
+          "D. Under the weather."
+        ],
+        "correct_answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "t5_m2_cr08",
+    "test_set": "t5",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t5_m2_cr08.ogg",
+    "transcript": "Woman: It's really noisy in the lobby, isn't it?",
+    "questions": [
+      {
+        "q_id": "t5_m2_cr08_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. Yes, I turned mine down.",
+          "B. I haven't been able to work with them yet.",
+          "C. They don't know how to do it.",
+          "D. It's the first day of the big medical conference."
+        ],
+        "correct_answer": "D"
+      }
+    ]
+  },
+  {
+    "id": "t5_m2_cv01",
+    "test_set": "t5",
+    "module": "m2",
+    "task_type": "cv",
+    "audio_url": "/audio/listening/t5_m2_cv01.ogg",
+    "transcript": "Man: What main dish should we prepare for our dinner party this weekend?\nWoman: The steak we ate at your parents' place last week was fabulous. We could do something similar.\nMan: Hmm, I don't think the Johnsons eat meat. I was thinking more along the lines of veggie lasagna.\nWoman: Oh, I do have a great recipe for that actually.\nMan: We have a winner then. I'll need the list of ingredients for my trip to the supermarket tonight.",
+    "questions": [
+      {
+        "q_id": "t5_m2_cv01_q1",
+        "question": "Why does the woman mention the man's parents?",
+        "options": [
+          "A. To identify people that should be invited",
+          "B. To request an item from the supermarket",
+          "C. To explain the source of a lasagna recipe",
+          "D. To propose a dish for a party"
+        ],
+        "correct_answer": "D"
+      },
+      {
+        "q_id": "t5_m2_cv01_q2",
+        "question": "What will the man most likely do in the evening?",
+        "options": [
+          "A. Buy some food",
+          "B. Speak with the Johnsons",
+          "C. Cook steak",
+          "D. Visit his parents"
+        ],
+        "correct_answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "t5_m2_an01",
+    "test_set": "t5",
+    "module": "m2",
+    "task_type": "an",
+    "audio_url": "/audio/listening/t5_m2_an01.ogg",
+    "transcript": "Man: Tickets for this year's spring music extravaganza at Gladstone Auditorium are now available for purchase online and at the student union box office. As always, the event will feature a lineup of your fellow students performing music from various genres, including rock, jazz, and country. This year features a special guest performer, internationally renowned cellist Ben Bernal, who graduated from our university twenty years ago. Tickets are expected to sell out quickly, so make sure to get yours today.",
+    "questions": [
+      {
+        "q_id": "t5_m2_an01_q1",
+        "question": "What is the main topic of the announcement?",
+        "options": [
+          "A. A new process for ordering tickets",
+          "B. A survey of student music preferences",
+          "C. A change of venue for concert",
+          "D. An upcoming musical performance"
+        ],
+        "correct_answer": "D"
+      },
+      {
+        "q_id": "t5_m2_an01_q2",
+        "question": "What is different about this year's event?",
+        "options": [
+          "A. It will be held outdoors.",
+          "B. It will include a performance by a former student.",
+          "C. It will focus on music from various countries.",
+          "D. It will feature dance performances."
+        ],
+        "correct_answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "t5_m2_at01",
+    "test_set": "t5",
+    "module": "m2",
+    "task_type": "at",
+    "audio_url": "/audio/listening/t5_m2_at01.ogg",
+    "transcript": "Man: Today, we're discussing the concept of the carbon footprint and its implications for environmental sustainability. A carbon footprint measures the total amount of greenhouse gases produced directly and indirectly by human activities, usually expressed in equivalent tons of carbon dioxide. This includes emissions from activities such as driving a car, using electricity, and manufacturing goods.\n\nThe importance of understanding our carbon footprint lies in its impact on global warming and climate change. Greenhouse gases trap heat in the atmosphere, leading to rising global temperatures, melting ice caps, and more extreme weather events. By measuring our carbon footprint, we can identify the main sources of emissions and take steps to reduce them. For instance, individuals can lower their carbon footprint by opting for public transportation, using energy-efficient appliances, and reducing meat consumption, since livestock farming is a significant source of methane emissions, a potent greenhouse gas.\n\nBusinesses can also play a crucial role by adopting sustainable practices like using renewable energy sources, improving energy efficiency, and minimizing waste. Moreover, governments can implement policies that promote carbon reduction, such as setting emissions targets, providing incentives for green technologies, and investing in sustainable infrastructure. Reducing our carbon footprint is essential for mitigating climate change and promoting a healthier planet for future generations. It requires collective effort and awareness to make meaningful progress.",
+    "questions": [
+      {
+        "q_id": "t5_m2_at01_q1",
+        "question": "What is the main topic of the talk?",
+        "options": [
+          "A. The effects of global warming",
+          "B. The concept of the carbon footprint",
+          "C. The benefits of renewable energy",
+          "D. The role of governments in sustainability"
+        ],
+        "correct_answer": "B"
+      },
+      {
+        "q_id": "t5_m2_at01_q2",
+        "question": "According to the talk, what can individuals do to lower their carbon footprint?",
+        "options": [
+          "A. Increase meat consumption",
+          "B. Use public transportation",
+          "C. Manufacture more goods",
+          "D. Trap heat in the atmosphere"
+        ],
+        "correct_answer": "B"
+      },
+      {
+        "q_id": "t5_m2_at01_q3",
+        "question": "Why does the speaker mention livestock farming?",
+        "options": [
+          "A. To explain a source of methane emissions",
+          "B. To discuss public transportation options",
+          "C. To highlight energy-efficient practices",
+          "D. To illustrate the impact of manufacturing goods"
+        ],
+        "correct_answer": "A"
+      },
+      {
+        "q_id": "t5_m2_at01_q4",
+        "question": "What can be inferred about the role of governments in reducing carbon footprints?",
+        "options": [
+          "A. They can only set emissions targets.",
+          "B. They are the primary source of greenhouse gases.",
+          "C. They can implement policies to promote carbon reduction.",
+          "D. They have a minimal impact on sustainability."
+        ],
+        "correct_answer": "C"
+      }
+    ]
+  }
+]

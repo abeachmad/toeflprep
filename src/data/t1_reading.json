@@ -1,0 +1,298 @@
+[
+  {
+    "id": "r_t1_m1_ctw01",
+    "test_set": "t1",
+    "module": "m1",
+    "task_type": "complete_the_words",
+    "passage_template": "Early civilizations, including those in Mesopotamia, Egypt, the Indus Valley, and China, emerged around river valleys, where fertile land and water resources supported agriculture. Th{{ey}} developed sophis{{ticated}} social struc{{tures}}, written lang{{uages}}, and adva{{nced}} technologies, wh{{ich}} allowed th{{em}} to thr{{ive}} and esta{{blish}} cities, tr{{ade}} networks, and even empires. Just as important were their significant contributions to fields like art, science, and law. These developments were crucial in shaping the course of human history.",
+    "answers": ["ey", "ticated", "tures", "uages", "nced", "ich", "em", "ive", "blish", "ade"]
+  },
+  {
+    "id": "r_t1_m1_daily01",
+    "test_set": "t1",
+    "module": "m1",
+    "task_type": "daily_life",
+    "title": "Staff Meeting Notice",
+    "passage": "This is to let all employees know that the staff meeting scheduled for Wednesday, August 10th at 2:00 PM has been rescheduled. The meeting will now take place on Friday, August 12th at 3:00 PM in the main conference room. Please be on time. Thank you.",
+    "questions": [
+      {
+        "q_id": "r_t1_m1_daily01_q1",
+        "question": "What is the main purpose of the notice?",
+        "options": [
+          "A. To introduce new employees to staff",
+          "B. To announce a change in a meeting schedule",
+          "C. To apologize for a scheduling conflict",
+          "D. To inform employees of a conference opportunity"
+        ],
+        "correct_answer": "B"
+      },
+      {
+        "q_id": "r_t1_m1_daily01_q2",
+        "question": "When will the staff meeting take place?",
+        "options": [
+          "A. Wednesday, August 10th at 2:00 PM",
+          "B. Wednesday, August 10th at 3:00 PM",
+          "C. Friday, August 12th at 2:00 PM",
+          "D. Friday, August 12th at 3:00 PM"
+        ],
+        "correct_answer": "D"
+      }
+    ]
+  },
+  {
+    "id": "r_t1_m1_daily02",
+    "test_set": "t1",
+    "module": "m1",
+    "task_type": "daily_life",
+    "title": "RE: inquiry",
+    "passage": "Subject: RE: inquiry\n\nDear Mr. Santiago,\n\nWe are pleased that you are considering our facility for your mother's birthday party.\n\nOur outdoor area includes a playground and picnic tables, which can be set up to your preference. We offer a variety of dining options that suit different dietary needs. Please find the menu attached to this email.\n\nOur team can organize activities for people of all ages, including arts and crafts, board games, and more. We do not have photographers on staff, but we have worked with external professional photographers in the past and are happy to provide you with recommendations.\n\nTo secure your date, we require a down payment of 30 percent of the total cost. If you need to cancel your booking, please notify us at least fourteen days in advance. Cancellations made outside this window will forfeit the down payment.\n\nRegards,\nRebecca Yang",
+    "questions": [
+      {
+        "q_id": "r_t1_m1_daily02_q1",
+        "question": "What can be inferred about Mr. Santiago?",
+        "options": [
+          "A. He is about to celebrate his birthday.",
+          "B. He has used Rebecca Yang's facility in the past.",
+          "C. He is a professional event organizer.",
+          "D. He has requested information about Rebecca Yang's facility."
+        ],
+        "correct_answer": "D"
+      },
+      {
+        "q_id": "r_t1_m1_daily02_q2",
+        "question": "Rebecca Yang's team does NOT include",
+        "options": [
+          "A. Cooks",
+          "B. Professional photographers",
+          "C. People who can facilitate children's games",
+          "D. People who can set up picnic tables"
+        ],
+        "correct_answer": "B"
+      },
+      {
+        "q_id": "r_t1_m1_daily02_q3",
+        "question": "What information is being provided along with the email message?",
+        "options": [
+          "A. Food choices",
+          "B. Types of arts and crafts activities",
+          "C. Dates available for booking",
+          "D. Contact information of photographers"
+        ],
+        "correct_answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "r_t1_m1_acad01",
+    "test_set": "t1",
+    "module": "m1",
+    "task_type": "academic_passage",
+    "title": "The Effects of Urbanization on Bird Populations",
+    "passage": "Urbanization has had a profound impact on bird populations worldwide. As cities expand, natural habitats are replaced with buildings, roads, and other infrastructure. This leads to a significant reduction in the availability of nesting sites and food sources for birds.\n\nSome species, such as pigeons and sparrows, have adapted well to urban environments, taking advantage of the new resources and structures. However, many other species struggle to survive in these altered landscapes. Therefore, it is imperative to find solutions that help birds adapt to city life. One notable effect of urbanization is the change in bird song. Birds living in cities often sing at higher pitches and volumes than their rural counterparts. This adaptation helps them communicate over the noise of traffic and human activity. Additionally, the artificial lighting in cities can disrupt the natural circadian (daily time-related) rhythms of birds, affecting their breeding and feeding behaviors.\n\nConservationists are working to mitigate the negative effects of urbanization on birds. Initiatives such as creating urban green spaces, constructing bird-friendly buildings, and reducing light pollution are being implemented. These efforts aim to create a more hospitable environment for birds, allowing them to coexist with humans in urban settings.",
+    "questions": [
+      {
+        "q_id": "r_t1_m1_acad01_q1",
+        "question": "The word \"mitigate\" in the passage is closest in meaning to",
+        "options": [
+          "A. understand",
+          "B. analyze",
+          "C. communicate",
+          "D. reduce"
+        ],
+        "correct_answer": "D"
+      },
+      {
+        "q_id": "r_t1_m1_acad01_q2",
+        "question": "Which of the following is NOT mentioned as an effect of urbanization on birds in the passage?",
+        "options": [
+          "A. Reduced availability of nesting sites",
+          "B. Changes in bird song",
+          "C. Increased food sources",
+          "D. Disrupted circadian rhythms"
+        ],
+        "correct_answer": "C"
+      },
+      {
+        "q_id": "r_t1_m1_acad01_q3",
+        "question": "Why does the author mention pigeons and sparrows?",
+        "options": [
+          "A. To identify birds that struggle to survive in urban environments",
+          "B. To give examples of birds that have adjusted to living in urban settings",
+          "C. To highlight the diversity of urban bird species",
+          "D. To suggest that all birds can adapt to cities"
+        ],
+        "correct_answer": "B"
+      },
+      {
+        "q_id": "r_t1_m1_acad01_q4",
+        "question": "What is one initiative mentioned in the passage to help birds in urban areas?",
+        "options": [
+          "A. Introducing new bird species to urban areas",
+          "B. Providing human-made food sources to birds",
+          "C. Creating urban green spaces",
+          "D. Decreasing the amount of noise made by traffic"
+        ],
+        "correct_answer": "C"
+      },
+      {
+        "q_id": "r_t1_m1_acad01_q5",
+        "question": "What can be inferred about the impact artificial lighting in cities has on birds?",
+        "options": [
+          "A. It disrupts the natural behaviors of birds.",
+          "B. It allows birds to find food at night.",
+          "C. It helps birds to adapt to urban environments.",
+          "D. It increases the population of urban birds."
+        ],
+        "correct_answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "r_t1_m2_ctw01",
+    "test_set": "t1",
+    "module": "m2",
+    "task_type": "complete_the_words",
+    "passage_template": "Consciousness is the state of being aware of and able to think about one's own existence, thoughts, and surroundings. Wh{{en}} you lo{{ok}} in a mir{{ror}} and recognize your{{self}}, you exh{{ibit}} self-awareness, wh{{ich}} is n{{ot}} unique t{{o}} humans b{{ut}} is al{{so}} found in dolphins and great apes. Consciousness is not to be confused with cognition. The latter refers to mental processes involved in gaining knowledge and solving problems, like thinking, judging, and remembering.",
+    "answers": ["en", "ok", "ror", "self", "ibit", "ich", "ot", "o", "ut", "so"]
+  },
+  {
+    "id": "r_t1_m2_daily01",
+    "test_set": "t1",
+    "module": "m2",
+    "task_type": "daily_life",
+    "title": "Italian Cooking Class Reservation",
+    "passage": "Dear Ms. Simmons,\n\nWe are delighted to confirm your reservation for the Italian cooking class on June 25th at 4:00 PM. Please arrive fifteen minutes early for registration. Bring an apron, a chef's knife, and a notebook. We'll provide a cutting board.\n\nBest regards,\nLily Evans",
+    "questions": [
+      {
+        "q_id": "r_t1_m2_daily01_q1",
+        "question": "What is the main purpose of the e-mail?",
+        "options": [
+          "A. To request attendance at a class",
+          "B. To confirm a reservation for a class",
+          "C. To update travel plans",
+          "D. To provide registration instructions"
+        ],
+        "correct_answer": "B"
+      },
+      {
+        "q_id": "r_t1_m2_daily01_q2",
+        "question": "What is Ms. Simmons NOT required to bring?",
+        "options": [
+          "A. An apron",
+          "B. A cutting board",
+          "C. A chef's knife",
+          "D. A notebook"
+        ],
+        "correct_answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "r_t1_m2_daily02",
+    "test_set": "t1",
+    "module": "m2",
+    "task_type": "daily_life",
+    "title": "Annual conference",
+    "passage": "Subject: Annual conference\n\nDear Ms. Adams,\n\nWe are pleased to invite you to the annual educational psychology conference taking place on October 13-15.\n\nThis year's conference theme is \"Emotions and Psychological Processes.\" The keynote speaker will be Dr. Jane Smith. We will also organize four panel discussions with leading scholars as well as interactive workshops. More details will be forthcoming.\n\nWe are excited to announce the return of poster sessions this year, where graduate students and early-career researchers will present their work. If you would like to present your research in the poster session, please submit an extended abstract for review by the conference committee by August 31.\n\nBreakfast and lunch will be provided for a nominal fee with a variety of options to accommodate different dietary needs. Additionally, all attendees will receive a conference packet, including materials from the sessions and a certificate of participation.\n\nRegards,\nMichael Brown",
+    "questions": [
+      {
+        "q_id": "r_t1_m2_daily02_q1",
+        "question": "What is the main purpose of the email?",
+        "options": [
+          "A. To request information about Ms. Adams' research",
+          "B. To invite Ms. Adams to speak at a conference",
+          "C. To provide details about an event",
+          "D. To announce participants of the poster sessions"
+        ],
+        "correct_answer": "C"
+      },
+      {
+        "q_id": "r_t1_m2_daily02_q2",
+        "question": "Dr. Jane Smith will",
+        "options": [
+          "A. lead panel discussions",
+          "B. organize interactive workshops",
+          "C. talk about research about emotions",
+          "D. present her research in the poster session"
+        ],
+        "correct_answer": "C"
+      },
+      {
+        "q_id": "r_t1_m2_daily02_q3",
+        "question": "What can be inferred about the poster session?",
+        "options": [
+          "A. It has been part of the conference in the past.",
+          "B. It is for leading scholars of the field.",
+          "C. It is open to the public.",
+          "D. It will be held on August 31."
+        ],
+        "correct_answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "r_t1_m2_acad01",
+    "test_set": "t1",
+    "module": "m2",
+    "task_type": "academic_passage",
+    "title": "The History of Photography",
+    "passage": "The history of photography is marked by significant technological progress and artistic innovation. It began in the early nineteenth century with the invention of the camera obscura, a device that projected images onto a surface. The first permanent photograph was created by Joseph-Nicéphore Niépce in 1826 using a process called heliography, which required several hours of exposure to light. Photography quickly evolved with the development of daguerreotypes, introduced by Louis Daguerre in 1839. This method produced detailed images on silver-plated copper, but daguerreotypes needed delicate handling, and the exposure times required, although much shorter, still remained impractical for recording images of moving objects.\n\nThe invention of the calotype by William Henry Fox Talbot in the 1840s allowed for multiple copies of an image to be made from a single negative, revolutionizing the field. (A) In the late nineteenth and early twentieth centuries, the introduction of film and roll cameras made photography more accessible to the public. (B) George Eastman's establishment of the Kodak company in 1888 played a crucial role in this democratization, as his cameras were simple to use and affordable. (C) Today, digital photography has further transformed the medium, allowing instant image capture and sharing. (D)",
+    "questions": [
+      {
+        "q_id": "r_t1_m2_acad01_q1",
+        "question": "The word \"innovation\" in the passage is closest in meaning to",
+        "options": [
+          "A. success",
+          "B. advancement",
+          "C. activity",
+          "D. expression"
+        ],
+        "correct_answer": "B"
+      },
+      {
+        "q_id": "r_t1_m2_acad01_q2",
+        "question": "What is suggested about daguerreotypes?",
+        "options": [
+          "A. They were introduced by Joseph-Nicéphore Niépce.",
+          "B. They allowed for multiple copies of an image.",
+          "C. They required shorter exposure times than heliographs did.",
+          "D. They made it unnecessary to use silver-plated copper."
+        ],
+        "correct_answer": "C"
+      },
+      {
+        "q_id": "r_t1_m2_acad01_q3",
+        "question": "How did the calotype revolutionize photography?",
+        "options": [
+          "A. By enabling instant image capture",
+          "B. By reducing the need for delicate handling",
+          "C. By providing detailed images on silver-plated copper",
+          "D. By allowing multiple copies from a single negative"
+        ],
+        "correct_answer": "D"
+      },
+      {
+        "q_id": "r_t1_m2_acad01_q4",
+        "question": "Why does the author mention George Eastman's establishment of the Kodak company?",
+        "options": [
+          "A. To highlight the role of Kodak in making photography accessible to the public",
+          "B. To criticize the challenges of early photographic methods",
+          "C. To explain how film was invented",
+          "D. To suggest that Kodak introduced digital photography"
+        ],
+        "correct_answer": "A"
+      },
+      {
+        "q_id": "r_t1_m2_acad01_q5",
+        "question": "There are four locations (A, B, C, and D) in the passage that indicate where the following sentence could be added.\n\nThese developments have rendered the use of film and many types of cameras obsolete.\n\nWhere would the sentence best fit? Select a location where the sentence could be added to the passage.",
+        "options": [
+          "A. Option A",
+          "B. Option B",
+          "C. Option C",
+          "D. Option D"
+        ],
+        "correct_answer": "D"
+      }
+    ]
+  }
+]

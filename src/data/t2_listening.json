@@ -1,0 +1,606 @@
+[
+  {
+    "id": "t2_m1_cr01",
+    "test_set": "t2",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t2_m1_cr01.mp3",
+    "transcript": "Woman: Who's attending the trade show in Dubai?",
+    "questions": [
+      {
+        "q_id": "t2_m1_cr01_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. I'm going to the concert with friends.",
+          "B. Sheila and I traded work shifts yesterday.",
+          "C. Only the managers are going.",
+          "D. The location is the same as last year."
+        ],
+        "correct_answer": "C"
+      }
+    ]
+  },
+  {
+    "id": "t2_m1_cr02",
+    "test_set": "t2",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t2_m1_cr02.mp3",
+    "transcript": "Man: Don't we need to finish the sales report tomorrow?",
+    "questions": [
+      {
+        "q_id": "t2_m1_cr02_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. I took vacation time last week.",
+          "B. Which supervisor does Jack report to?",
+          "C. Yes, the annual sale begins tomorrow.",
+          "D. The deadline isn't until next week."
+        ],
+        "correct_answer": "D"
+      }
+    ]
+  },
+  {
+    "id": "t2_m1_cr03",
+    "test_set": "t2",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t2_m1_cr03.mp3",
+    "transcript": "Woman: When will the house be put up for sale?",
+    "questions": [
+      {
+        "q_id": "t2_m1_cr03_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. Tomorrow morning.",
+          "B. Every Tuesday.",
+          "C. It arrived yesterday at 5 o'clock.",
+          "D. She put it up on the shelf."
+        ],
+        "correct_answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "t2_m1_cr04",
+    "test_set": "t2",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t2_m1_cr04.mp3",
+    "transcript": "Man: The online store offers multiple delivery options, doesn't it?",
+    "questions": [
+      {
+        "q_id": "t2_m1_cr04_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. I've shopped there many times.",
+          "B. There is only one free option.",
+          "C. Warehouse space is limited.",
+          "D. Inventory is taken every Friday."
+        ],
+        "correct_answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "t2_m1_cr05",
+    "test_set": "t2",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t2_m1_cr05.mp3",
+    "transcript": "Man: When is the budget meeting?",
+    "questions": [
+      {
+        "q_id": "t2_m1_cr05_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. He will meet her today.",
+          "B. We've exceeded the budget.",
+          "C. In about an hour.",
+          "D. On the fourth floor."
+        ],
+        "correct_answer": "C"
+      }
+    ]
+  },
+  {
+    "id": "t2_m1_cr06",
+    "test_set": "t2",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t2_m1_cr06.mp3",
+    "transcript": "Woman: How long before the furniture arrives?",
+    "questions": [
+      {
+        "q_id": "t2_m1_cr06_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. The couch is so comfortable.",
+          "B. The movers were delayed.",
+          "C. The desk is 1.5 meters long.",
+          "D. We're remodeling the kitchen."
+        ],
+        "correct_answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "t2_m1_cr07",
+    "test_set": "t2",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t2_m1_cr07.mp3",
+    "transcript": "Man: Where can I go for a quick lunch?",
+    "questions": [
+      {
+        "q_id": "t2_m1_cr07_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. We had eggs for breakfast.",
+          "B. Not more than twenty minutes.",
+          "C. I love to cook too.",
+          "D. Anne's on Fourth Street is good."
+        ],
+        "correct_answer": "D"
+      }
+    ]
+  },
+  {
+    "id": "t2_m1_cr08",
+    "test_set": "t2",
+    "module": "m1",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t2_m1_cr08.mp3",
+    "transcript": "Woman: Where is the fashion show next week?",
+    "questions": [
+      {
+        "q_id": "t2_m1_cr08_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. No, the week after!",
+          "B. Formal wear is expected.",
+          "C. At the new convention center downtown.",
+          "D. That play has gotten good reviews."
+        ],
+        "correct_answer": "C"
+      }
+    ]
+  },
+  {
+    "id": "t2_m1_cv01",
+    "test_set": "t2",
+    "module": "m1",
+    "task_type": "cv",
+    "audio_url": "/audio/listening/t2_m1_cv01.mp3",
+    "transcript": "Man: Going to the farmers market on Saturday?\nWoman: Yes, I need to pick up some fresh vegetables.\nMan: Me too. I love the produce there. I wish it were closer to downtown though.\nWoman: Yeah, changing two bus lines is a bit much.\nMan: Maybe let's try to recruit Michael and Sarah to come with us. Taking a rideshare wouldn't be so expensive if we split the fare among the four of us.\nWoman: That's a thought. Though I'm pretty sure the two of them are going to a wedding this Saturday.",
+    "questions": [
+      {
+        "q_id": "t2_m1_cv01_q1",
+        "question": "What do the speakers dislike about the farmers market?",
+        "options": [
+          "A. Its location is inconvenient.",
+          "B. Its supply of vegetables is limited.",
+          "C. It is often closed on Saturdays.",
+          "D. It can be expensive."
+        ],
+        "correct_answer": "A"
+      },
+      {
+        "q_id": "t2_m1_cv01_q2",
+        "question": "Why does the woman mention a wedding?",
+        "options": [
+          "A. To make a point about rideshare prices",
+          "B. To explain why she needs to buy vegetables",
+          "C. To invite the man to an event",
+          "D. To identify a problem with the man's plan"
+        ],
+        "correct_answer": "D"
+      }
+    ]
+  },
+  {
+    "id": "t2_m1_cv02",
+    "test_set": "t2",
+    "module": "m1",
+    "task_type": "cv",
+    "audio_url": "/audio/listening/t2_m1_cv02.mp3",
+    "transcript": "Man: Are you going to the book club meeting tonight?\nWoman: I haven't finished the book yet.\nMan: That's OK! And yeah, Jake Homgren's novels can be a slog sometimes. But the philosophical insights in them are fascinating.\nWoman: Maybe if I hear other club members' perspectives, it'll help me follow the book better and make the reading go faster.\nMan: This was exactly my experience when we discussed Chen Wang's poems last week.",
+    "questions": [
+      {
+        "q_id": "t2_m1_cv02_q1",
+        "question": "What do the speakers imply about the book that will be discussed tonight?",
+        "options": [
+          "A. It provides diverse perspectives.",
+          "B. It is less philosophical than its author's other books.",
+          "C. It is very popular among book club members.",
+          "D. It is difficult to understand."
+        ],
+        "correct_answer": "D"
+      },
+      {
+        "q_id": "t2_m1_cv02_q2",
+        "question": "What does the man say about Chen Wang's poems?",
+        "options": [
+          "A. They are similar to novels in some ways.",
+          "B. They lack philosophical insights.",
+          "C. He could read them more quickly after a book club discussion.",
+          "D. A book of them took him a week to read."
+        ],
+        "correct_answer": "C"
+      }
+    ]
+  },
+  {
+    "id": "t2_m1_an01",
+    "test_set": "t2",
+    "module": "m1",
+    "task_type": "an",
+    "audio_url": "/audio/listening/t2_m1_an01.mp3",
+    "transcript": "Man: Good afternoon, everyone. Just a reminder that the annual Spring Festival will be held this Saturday to celebrate the coming warm weather and the end of the school year. It will take place on the main campus lawn from 1 to 4 P.M. There will be food stands, games, and, from 3 to 4 P.M., live music from student bands. We hope you all can join us for a fun-filled day!",
+    "questions": [
+      {
+        "q_id": "t2_m1_an01_q1",
+        "question": "What is the purpose of the event?",
+        "options": [
+          "A. To support professional musicians",
+          "B. To raise funds",
+          "C. To increase awareness of an issue",
+          "D. To celebrate spring"
+        ],
+        "correct_answer": "D"
+      },
+      {
+        "q_id": "t2_m1_an01_q2",
+        "question": "What can students do during the last hour of the event?",
+        "options": [
+          "A. Listen to music",
+          "B. Attend lectures",
+          "C. Watch a sports competition",
+          "D. Purchase arts and crafts"
+        ],
+        "correct_answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "t2_m1_at01",
+    "test_set": "t2",
+    "module": "m1",
+    "task_type": "at",
+    "audio_url": "/audio/listening/t2_m1_at01.mp3",
+    "transcript": "Professor: The bystander effect is a social psychological theory according to which individuals are less likely to offer help to a victim when other people are present. The theory was first proposed by researchers in the 1960s, based on observations. The bystander effect can be explained through two primary factors: diffusion of responsibility and social influence. Diffusion of responsibility occurs when people believe that someone else will take action, and so they feel less personal responsibility. Social influence involves looking to others for cues on how to behave, especially in ambiguous situations. If others are not helping, individuals may interpret the situation as non-emergency and refrain from intervening.\n\nMore recent studies, however, have disputed the claim that the presence of more bystanders can decrease the likelihood of assistance. One study from 2019 that analyzed video footage from multiple cities found that in 9 out of 10 incidents, at least one bystander did take action to help. This study found that a bystander was actually more likely to intervene when more bystanders were present. Some factors that may influence bystander behavior include the level of danger and whether bystanders know each other.",
+    "questions": [
+      {
+        "q_id": "t2_m1_at01_q1",
+        "question": "What is the main topic of the talk?",
+        "options": [
+          "A. How a social psychological theory was developed",
+          "B. How the presence of others can affect a decision",
+          "C. How to help people in different emergencies",
+          "D. How to identify emergency situations"
+        ],
+        "correct_answer": "B"
+      },
+      {
+        "q_id": "t2_m1_at01_q2",
+        "question": "According to the talk, how might social influence affect an individual's behavior?",
+        "options": [
+          "A. A person may interpret a situation as less urgent if no one around them intervenes.",
+          "B. A person may be unwilling to be the first to act.",
+          "C. An individual is more likely to act to impress the others in the group.",
+          "D. An individual is less likely to act when specifically asked to do so."
+        ],
+        "correct_answer": "A"
+      },
+      {
+        "q_id": "t2_m1_at01_q3",
+        "question": "Why does the speaker discuss a study from 2019?",
+        "options": [
+          "A. To illustrate how new technologies have improved social psychological research",
+          "B. To provide evidence that challenges earlier research",
+          "C. To support the idea that it is dangerous for bystanders to offer help",
+          "D. To argue that not many bystanders are willing to help"
+        ],
+        "correct_answer": "B"
+      },
+      {
+        "q_id": "t2_m1_at01_q4",
+        "question": "What is NOT mentioned as a factor that influences bystander behavior?",
+        "options": [
+          "A. The number of bystanders",
+          "B. The degree of danger",
+          "C. The location of the incident",
+          "D. The familiarity of bystanders to one another"
+        ],
+        "correct_answer": "C"
+      }
+    ]
+  },
+  {
+    "id": "t2_m2_cr01",
+    "test_set": "t2",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t2_m2_cr01.mp3",
+    "transcript": "Man: Who should present at the research seminar?",
+    "questions": [
+      {
+        "q_id": "t2_m2_cr01_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. Other research.",
+          "B. Dr. Wang can.",
+          "C. At Jenna's house.",
+          "D. On Thursday."
+        ],
+        "correct_answer": "B"
+      }
+    ]
+  },
+  {
+    "id": "t2_m2_cr02",
+    "test_set": "t2",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t2_m2_cr02.mp3",
+    "transcript": "Woman: Where's the nearest movie theater?",
+    "questions": [
+      {
+        "q_id": "t2_m2_cr02_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. An afternoon showing.",
+          "B. Five large screens.",
+          "C. I'm not available.",
+          "D. I'm not familiar with this area."
+        ],
+        "correct_answer": "D"
+      }
+    ]
+  },
+  {
+    "id": "t2_m2_cr03",
+    "test_set": "t2",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t2_m2_cr03.mp3",
+    "transcript": "Man: Tom told me he likes playing chess.",
+    "questions": [
+      {
+        "q_id": "t2_m2_cr03_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. I've never seen him play before.",
+          "B. I just took my turn.",
+          "C. Some pieces are missing.",
+          "D. That's tomorrow."
+        ],
+        "correct_answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "t2_m2_cr04",
+    "test_set": "t2",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t2_m2_cr04.mp3",
+    "transcript": "Woman: Would you like to join us for a coffee break?",
+    "questions": [
+      {
+        "q_id": "t2_m2_cr04_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. Two sugars, please.",
+          "B. On the left.",
+          "C. Sure, that's great.",
+          "D. I lost mine."
+        ],
+        "correct_answer": "C"
+      }
+    ]
+  },
+  {
+    "id": "t2_m2_cr05",
+    "test_set": "t2",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t2_m2_cr05.mp3",
+    "transcript": "Man: Would you rather watch TV or read a book?",
+    "questions": [
+      {
+        "q_id": "t2_m2_cr05_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. I lost my bookmark.",
+          "B. At 3 o'clock.",
+          "C. I prefer watching shows.",
+          "D. Over on the bookshelf."
+        ],
+        "correct_answer": "C"
+      }
+    ]
+  },
+  {
+    "id": "t2_m2_cr06",
+    "test_set": "t2",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t2_m2_cr06.mp3",
+    "transcript": "Woman: Where can I find more printer paper?",
+    "questions": [
+      {
+        "q_id": "t2_m2_cr06_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. There's some in the cabinet.",
+          "B. The technician called.",
+          "C. First thing in the morning.",
+          "D. I finished reading the paper."
+        ],
+        "correct_answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "t2_m2_cr07",
+    "test_set": "t2",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t2_m2_cr07.mp3",
+    "transcript": "Man: Can I call you if I have questions about tomorrow's delivery?",
+    "questions": [
+      {
+        "q_id": "t2_m2_cr07_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. Yesterday morning.",
+          "B. I forget what it's called.",
+          "C. In the copy room.",
+          "D. It's better if you text."
+        ],
+        "correct_answer": "D"
+      }
+    ]
+  },
+  {
+    "id": "t2_m2_cr08",
+    "test_set": "t2",
+    "module": "m2",
+    "task_type": "cr",
+    "audio_url": "/audio/listening/t2_m2_cr08.mp3",
+    "transcript": "Woman: I can't figure out how to fix my bicycle.",
+    "questions": [
+      {
+        "q_id": "t2_m2_cr08_q1",
+        "question": "Choose the best response.",
+        "options": [
+          "A. A broken chain.",
+          "B. Every day.",
+          "C. Ask Kenny.",
+          "D. The new trail."
+        ],
+        "correct_answer": "C"
+      }
+    ]
+  },
+  {
+    "id": "t2_m2_cv01",
+    "test_set": "t2",
+    "module": "m2",
+    "task_type": "cv",
+    "audio_url": "/audio/listening/t2_m2_cv01.mp3",
+    "transcript": "Woman: How are preparations for tomorrow's meeting with the board coming along? Is your marketing presentation all set?\nMan: Almost. I've finalized the slides, but I still need to print the handouts—and the printer's acting up.\nWoman: Again? That's the third time this week. Do you want me to check it out? The last couple of times I had an issue, I managed to get it working again.\nMan: That would be great. I've already tried fiddling with it, but no luck.\nWoman: I'll head down to the copy room right now and see what I can do.",
+    "questions": [
+      {
+        "q_id": "t2_m2_cv01_q1",
+        "question": "What problem are the speakers discussing?",
+        "options": [
+          "A. A computer file is not opening.",
+          "B. A piece of equipment is not working.",
+          "C. A presentation time has been changed.",
+          "D. Some slides are not displaying properly."
+        ],
+        "correct_answer": "B"
+      },
+      {
+        "q_id": "t2_m2_cv01_q2",
+        "question": "What does the woman offer to do?",
+        "options": [
+          "A. Attempt to repair a printer",
+          "B. Review the man's handouts",
+          "C. Help the man practice a presentation",
+          "D. Make copies of the man's presentation"
+        ],
+        "correct_answer": "A"
+      }
+    ]
+  },
+  {
+    "id": "t2_m2_an01",
+    "test_set": "t2",
+    "module": "m2",
+    "task_type": "an",
+    "audio_url": "/audio/listening/t2_m2_an01.mp3",
+    "transcript": "Man: Attention everyone! The student lounge will be closed next week from Monday to Friday for renovations. Please use the library or other study areas during this time. We apologize for any inconvenience.",
+    "questions": [
+      {
+        "q_id": "t2_m2_an01_q1",
+        "question": "What is the main purpose of the announcement?",
+        "options": [
+          "A. To request help with renovations",
+          "B. To apologize for the inconvenience",
+          "C. To announce the availability of new study areas",
+          "D. To inform students about lounge closure"
+        ],
+        "correct_answer": "D"
+      },
+      {
+        "q_id": "t2_m2_an01_q2",
+        "question": "What are students advised to do during the lounge closure?",
+        "options": [
+          "A. Request alternative study spaces",
+          "B. Schedule meetings elsewhere",
+          "C. Use the library or other study areas",
+          "D. Participate in renovation activities"
+        ],
+        "correct_answer": "C"
+      }
+    ]
+  },
+  {
+    "id": "t2_m2_at01",
+    "test_set": "t2",
+    "module": "m2",
+    "task_type": "at",
+    "audio_url": "/audio/listening/t2_m2_at01.mp3",
+    "transcript": "Professor: Behavioral economics is a field that combines insights from psychology and economics to understand how people make economic decisions. Unlike traditional economics, which assumes that individuals act rationally, behavioral economics recognizes that people often behave irrationally due to cognitive biases and emotional factors.\n\nOne key concept in behavioral economics is the idea of heuristics, which are mental shortcuts that people use to make decisions quickly. While heuristics can be helpful, they can also lead to systematic errors in judgment. For example, the availability heuristic causes people to overestimate the likelihood of events that are widely reported, such as plane crashes, while underestimating more common risks like car accidents. Another important concept is loss aversion, which suggests that people experience the pain of loss more intensely than the pleasure of gain. This can lead to risk-averse behavior, where individuals are more likely to avoid losses than to pursue equivalent gains. For instance, investors might hold onto losing stocks for too long, hoping they will rebound, rather than cutting their losses.\n\nUnderstanding these and other behavioral biases can help policymakers design better economic policies and interventions. Next, we will examine how nudges, or subtle changes in the way choices are presented, can help people reach better decisions.",
+    "questions": [
+      {
+        "q_id": "t2_m2_at01_q1",
+        "question": "What is the main topic of the talk?",
+        "options": [
+          "A. How the field of behavioral economics developed over time",
+          "B. Why an assumption in traditional economics is not always correct",
+          "C. Some examples of unusual human behavior",
+          "D. The role of policymakers in economics"
+        ],
+        "correct_answer": "B"
+      },
+      {
+        "q_id": "t2_m2_at01_q2",
+        "question": "According to the speaker, what is a problem with using heuristics?",
+        "options": [
+          "A. They do not allow decisions to be made quickly.",
+          "B. They can result in mistakes in judgment.",
+          "C. They ignore the emotional consequences of actions.",
+          "D. They cause people to focus too much on gains."
+        ],
+        "correct_answer": "B"
+      },
+      {
+        "q_id": "t2_m2_at01_q3",
+        "question": "Why does the speaker mention stocks?",
+        "options": [
+          "A. To provide an example of people's desire to avoid losses",
+          "B. To highlight the pleasure of gains",
+          "C. To describe the importance of rational decision-making",
+          "D. To discuss the benefits of heuristics."
+        ],
+        "correct_answer": "A"
+      },
+      {
+        "q_id": "t2_m2_at01_q4",
+        "question": "What will the speaker most likely discuss next?",
+        "options": [
+          "A. A popular practice among investors",
+          "B. A method that economists use to examine human behavior",
+          "C. An example of an intervention by policymakers",
+          "D. A way of helping people improve their decision-making"
+        ],
+        "correct_answer": "D"
+      }
+    ]
+  }
+]
